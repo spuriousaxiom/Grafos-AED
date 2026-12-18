@@ -2,7 +2,7 @@
 
 Proyecto desarrollado para la actividad del **Tema 4** de la asignatura **Algoritmos y Estructuras de Datos I** (Grado en Ingeniería Informática, Facultad de Informática, Universidad de Murcia — Curso 2026/2027).
 
-**Autores:** Andrés González Sánchez y José Luis Serrano Ware.
+**Autores:** Andrés González Sánchez y José Luis Serrano War.
 
 ---
 
